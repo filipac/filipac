@@ -9,6 +9,7 @@
 #### Latest blog posts
 
 <ul>
+<li><a href=https://pacurar.dev/you-can-leave-your-laptop-in-the-bag-unless-your-name-is-filip/>You Can Leave Your Laptop in the Bag. Unless Your Name Is Filip</a></li>
 <li><a href=https://pacurar.dev/i-rebuilt-my-churchs-website-in-8-hours-with-statamic-and-a-little-help-from-ai/>I rebuilt my church’s website in 8 hours (with Statamic and a little help from AI)</a></li>
 <li><a href=https://pacurar.dev/a-quick-tip-for-anyone-going-into-a-technical-interview/>A Quick Tip for Anyone Going Into a Technical Interview</a></li>
 <li><a href=https://pacurar.dev/electric-scooters-in-my-neighborhood-and-parents-who-dont-see-the-danger/>Electric scooters in my neighborhood, and parents who don’t see the danger</a></li>
@@ -18,7 +19,6 @@
 <li><a href=https://pacurar.dev/ai-made-posters-lets-not-embarrass-ourselves/>AI-made posters: let’s not embarrass ourselves</a></li>
 <li><a href=https://pacurar.dev/what-i-look-for-when-interviewing-senior-developers/>What I Look For When Interviewing Senior Developers</a></li>
 <li><a href=https://pacurar.dev/blog-revamp-spring-2026-edition/>Blog revamp – spring 2026 edition</a></li>
-<li><a href=https://pacurar.dev/how-i-managed-to-lose-34-kilograms/>How I Managed to Lose 34 Kilograms</a></li>
 </ul>
 
 [📑 ➡️ More blog posts](https://pacurar.dev/blog)
